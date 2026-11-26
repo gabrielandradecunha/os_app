@@ -1,7 +1,5 @@
 # SISTEMA DE ORDEM DE SERVIÇOS PARA EMPRESAS
 
-![home](./imgs/home.png)
-
 Este é um sistema de gerenciamento de Ordens de Serviços (O.S.), Empresas, Clientes e Usuários, desenvolvido em **Node.js** com **Express** escrito em **Typescript**, **React.js** no frontend e banco de dados **PostgreSQL**. 
 
 ---
